@@ -1,6 +1,6 @@
 # 2026 传奇单机版全库目录索引（GOM / 新GOM / 翎风 LF 免架设纯净端）
 
-> 自动同步自官网公开目录 [https://www.77ycq.com/games](https://www.77ycq.com/games) · 最后更新：2026-12-14 21:00 · 在架即玩版本 **189** 款 · 可自助点播老服档案 **3,150+** 款。
+> 自动同步自官网公开目录 [https://www.77ycq.com/games](https://www.77ycq.com/games) · 最后更新：2026-12-17 22:09 · 在架即玩版本 **189** 款 · 可自助点播老服档案 **3,150+** 款。
 
 ## 官方核心入口
 
@@ -12,6 +12,8 @@
 
 ## 高频痛点与玩法专题直达
 
+- [1.76 单机 (8)](https://www.77ycq.com/topic/176)
+- [1.80 单机 (3)](https://www.77ycq.com/topic/180)
 - [单职业单机 (125)](https://www.77ycq.com/topic/single)
 - [三职业复古 (60)](https://www.77ycq.com/topic/triple)
 - [沉默专属 (121)](https://www.77ycq.com/topic/chenmo)
@@ -40,21 +42,30 @@
 
 ## 装机排障与进阶攻略文档
 
+- [guide-feature-spotlight-gom-32050-63a7de](https://www.77ycq.com/guide/guide-feature-spotlight-gom-32050-63a7de)
+- [solo-or-triple](https://www.77ycq.com/guide/solo-or-triple)
+- [move-cloud-save](https://www.77ycq.com/guide/move-cloud-save)
+- [guide-feature-spotlight-lf-30605-a23f56](https://www.77ycq.com/guide/guide-feature-spotlight-lf-30605-a23f56)
+- [176-vs-180](https://www.77ycq.com/guide/176-vs-180)
+- [guide-nostalgia-story-lf-47320-925dcd](https://www.77ycq.com/guide/guide-nostalgia-story-lf-47320-925dcd)
+- [chuanqi-danji-mian-jiashe-jiaocheng](https://www.77ycq.com/guide/chuanqi-danji-mian-jiashe-jiaocheng)
+- [chuanqi-danji-lianji-cundang-gonglue](https://www.77ycq.com/guide/chuanqi-danji-lianji-cundang-gonglue)
+- [chuanqi-danji-hezi-xuanze](https://www.77ycq.com/guide/chuanqi-danji-hezi-xuanze)
+- [chuanqi-danji-hezi-duibi-2026](https://www.77ycq.com/guide/chuanqi-danji-hezi-duibi-2026)
+- [chuanqi-danji-gom-lf-yinqing-qubie](https://www.77ycq.com/guide/chuanqi-danji-gom-lf-yinqing-qubie)
+- [chuanqi-danji-gm-mingling-daquan](https://www.77ycq.com/guide/chuanqi-danji-gm-mingling-daquan)
+- [chuanqi-danji-changjian-wenda-daquan](https://www.77ycq.com/guide/chuanqi-danji-changjian-wenda-daquan)
+- [chuanqi-danji-3150-laofu-dianbo-zhinan](https://www.77ycq.com/guide/chuanqi-danji-3150-laofu-dianbo-zhinan)
 - [guide-roundup-guide-lf-42037-63c0bc](https://www.77ycq.com/guide/guide-roundup-guide-lf-42037-63c0bc)
 - [guide-gameplay-highlight-gom-41183-e0ebc5](https://www.77ycq.com/guide/guide-gameplay-highlight-gom-41183-e0ebc5)
 - [chuanqi-danji-win7-win11-jianrong-zhinan](https://www.77ycq.com/guide/chuanqi-danji-win7-win11-jianrong-zhinan)
 - [chuanqi-danji-mianfei-tiyan-vs-danbanben](https://www.77ycq.com/guide/chuanqi-danji-mianfei-tiyan-vs-danbanben)
-- [chuanqi-danji-mian-jiashe-jiaocheng](https://www.77ycq.com/guide/chuanqi-danji-mian-jiashe-jiaocheng)
 - [chuanqi-danji-heiping-baiping-xiufu](https://www.77ycq.com/guide/chuanqi-danji-heiping-baiping-xiufu)
-- [chuanqi-danji-gom-lf-yinqing-qubie](https://www.77ycq.com/guide/chuanqi-danji-gom-lf-yinqing-qubie)
 - [chuanqi-danji-gm-shuazhuangbei-jiaocheng](https://www.77ycq.com/guide/chuanqi-danji-gm-shuazhuangbei-jiaocheng)
 - [chuanqi-danji-changjian-wenti-paizhang](https://www.77ycq.com/guide/chuanqi-danji-changjian-wenti-paizhang)
 - [guide-nostalgia-story-lf-17883-b9ab4a](https://www.77ycq.com/guide/guide-nostalgia-story-lf-17883-b9ab4a)
-- [chuanqi-danji-lianji-cundang-gonglue](https://www.77ycq.com/guide/chuanqi-danji-lianji-cundang-gonglue)
 - [chuanqi-danji-laofu-dianbo-guanming](https://www.77ycq.com/guide/chuanqi-danji-laofu-dianbo-guanming)
 - [chuanqi-danji-jiaren-gongsha-wanfa](https://www.77ycq.com/guide/chuanqi-danji-jiaren-gongsha-wanfa)
-- [chuanqi-danji-hezi-xuanze](https://www.77ycq.com/guide/chuanqi-danji-hezi-xuanze)
-- [chuanqi-danji-gm-mingling-daquan](https://www.77ycq.com/guide/chuanqi-danji-gm-mingling-daquan)
 - [chuanqi-danji-banben-tuijian-2026](https://www.77ycq.com/guide/chuanqi-danji-banben-tuijian-2026)
 - [chuanqi-danji-176-180-fugu-gonglue](https://www.77ycq.com/guide/chuanqi-danji-176-180-fugu-gonglue)
 - [chenmo-zhuanshu-chuanqi-danji-rukou](https://www.77ycq.com/guide/chenmo-zhuanshu-chuanqi-danji-rukou)
@@ -73,7 +84,7 @@
 | 207 | [刀锋寒](https://www.77ycq.com/game/207) | 单职业 | 专属 | 138 MB | 六大陆专属剧情单职业，自动回收、坐骑系统、光柱、两种族。 |
 | 206 | [上古传说](https://www.77ycq.com/game/206) | 单职业 | 专属 | 155 MB | 六大陆专属神器单职业，智能假人、自动回收、血脉法宝。 |
 | 205 | [云之复古](https://www.77ycq.com/game/205) | 三职业 | 复古 | 94 MB | 三大陆复古三职业，天赋系统、宝石镶嵌、自动回收。 |
-| 204 | [老伤](https://www.77ycq.com/game/204) | 三职业 | 复古 | 110 MB | 八大陆复古公益三职业，自动回收、词条鉴定、伤心神剑。 |
+| 204 | [老伤](https://www.77ycq.com/game/204) | 三职业 | 复古 | 99 MB | 八大陆复古公益三职业，自动回收、词条鉴定、伤心神剑。 |
 | 203 | [封魔之印](https://www.77ycq.com/game/203) | 单职业 | 专属 | 180 MB | 十大陆专属神器单职业，10大陆、血脉晋升、夜星魔域、自动回收。 |
 | 202 | [飘渺沉默](https://www.77ycq.com/game/202) | 单职业 | 专属 | 117 MB | 专属沉默单职业玩法，刀刀切割、血牛之体、沙城捐献、独孤九剑。 |
 | 201 | [龍神火龙](https://www.77ycq.com/game/201) | 单职业 | 火龙 | 109 MB | 五大陆微变火龙单职业，智能假人、掉落榜单、自动回收。 |
