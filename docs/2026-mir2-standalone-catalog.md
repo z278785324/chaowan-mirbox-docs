@@ -1,6 +1,6 @@
 # 2026 传奇单机版全库目录索引（GOM / 新GOM / 翎风 LF 免架设纯净端）
 
-> 自动同步自官网公开目录 [https://www.77ycq.com/games](https://www.77ycq.com/games) · 最后更新：2026-12-17 22:09 · 在架即玩版本 **189** 款 · 可自助点播老服档案 **3,150+** 款。
+> 自动同步自官网公开目录 [https://www.77ycq.com/games](https://www.77ycq.com/games) · 最后更新：2026-12-18 17:36 · 在架即玩版本 **190** 款 · 可自助点播老服档案 **3,150+** 款。
 
 ## 官方核心入口
 
@@ -14,21 +14,21 @@
 
 - [1.76 单机 (8)](https://www.77ycq.com/topic/176)
 - [1.80 单机 (3)](https://www.77ycq.com/topic/180)
-- [单职业单机 (125)](https://www.77ycq.com/topic/single)
+- [单职业单机 (126)](https://www.77ycq.com/topic/single)
 - [三职业复古 (60)](https://www.77ycq.com/topic/triple)
 - [沉默专属 (121)](https://www.77ycq.com/topic/chenmo)
-- [1.76/1.80复古 (52)](https://www.77ycq.com/topic/fugu)
-- [神器微变 (135)](https://www.77ycq.com/topic/shenqi)
+- [1.76/1.80复古 (53)](https://www.77ycq.com/topic/fugu)
+- [神器微变 (136)](https://www.77ycq.com/topic/shenqi)
 - [迷失冰雪暗黑 (24)](https://www.77ycq.com/topic/mishi)
-- [剧情专属 (150)](https://www.77ycq.com/topic/juqing)
-- [无限刀攻速 (44)](https://www.77ycq.com/topic/wuxiandao)
-- [自带GM后台 (189)](https://www.77ycq.com/topic/gm)
-- [假人攻沙 (189)](https://www.77ycq.com/topic/jiaren)
-- [好友联机 (189)](https://www.77ycq.com/topic/lianji)
-- [Win11兼容 (189)](https://www.77ycq.com/topic/win11)
-- [黑屏修复 (189)](https://www.77ycq.com/topic/heiping)
-- [免架设一键 (189)](https://www.77ycq.com/topic/mianjiashe)
-- [低配/微端 (189)](https://www.77ycq.com/topic/weiduan)
+- [剧情专属 (151)](https://www.77ycq.com/topic/juqing)
+- [无限刀攻速 (45)](https://www.77ycq.com/topic/wuxiandao)
+- [自带GM后台 (190)](https://www.77ycq.com/topic/gm)
+- [假人攻沙 (190)](https://www.77ycq.com/topic/jiaren)
+- [好友联机 (190)](https://www.77ycq.com/topic/lianji)
+- [Win11兼容 (190)](https://www.77ycq.com/topic/win11)
+- [黑屏修复 (190)](https://www.77ycq.com/topic/heiping)
+- [免架设一键 (190)](https://www.77ycq.com/topic/mianjiashe)
+- [低配/微端 (190)](https://www.77ycq.com/topic/weiduan)
 
 ## 3,150+ 经典老服题材流派分类
 
@@ -42,6 +42,7 @@
 
 ## 装机排障与进阶攻略文档
 
+- [guide-feature-spotlight-lf-405-6c10cc](https://www.77ycq.com/guide/guide-feature-spotlight-lf-405-6c10cc)
 - [guide-feature-spotlight-gom-32050-63a7de](https://www.77ycq.com/guide/guide-feature-spotlight-gom-32050-63a7de)
 - [solo-or-triple](https://www.77ycq.com/guide/solo-or-triple)
 - [move-cloud-save](https://www.77ycq.com/guide/move-cloud-save)
@@ -70,10 +71,11 @@
 - [chuanqi-danji-176-180-fugu-gonglue](https://www.77ycq.com/guide/chuanqi-danji-176-180-fugu-gonglue)
 - [chenmo-zhuanshu-chuanqi-danji-rukou](https://www.77ycq.com/guide/chenmo-zhuanshu-chuanqi-danji-rukou)
 
-## 全部已上架免架设单机版本列表（共 189 款）
+## 全部已上架免架设单机版本列表（共 190 款）
 
 | ID | 版本名称 | 职业设定 | 玩法标签 | 体积 | 简介与详情直达 |
 |---:|---|---|---|---|---|
+| 216 | [玄武火龙](https://www.77ycq.com/game/216) | 单职业 | 复古 | 123 MB | 四大陆微变复古单职业，智能假人、自动回收、五行系统。 |
 | 215 | [天启III轮回劫](https://www.77ycq.com/game/215) | 单职业 | 专属 | 175 MB | 七大陆专属神器单职业，智能假人、职业进阶、自动回收。 |
 | 214 | [星辰剑歌番外篇](https://www.77ycq.com/game/214) | 单职业 | 专属 | 173 MB | 六大陆专属剧情单职业，智能假人、神装觉醒、自动回收。 |
 | 213 | [觉醒之战](https://www.77ycq.com/game/213) | 三职业 | 专属 | 96 MB | 专属神器三职业玩法，属性转换、四象神塔、符石生肖。 |

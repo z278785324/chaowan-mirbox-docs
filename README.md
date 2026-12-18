@@ -20,7 +20,7 @@
 | **《Win10/Win11 单机传奇黑屏/微端故障排查手册》** | 端游物理隔离、登录器白屏、进门黑屏、高分屏 DPI、杀软加白与本地端口冲突排查 | [docs/win10-win11-troubleshooting.md](docs/win10-win11-troubleshooting.md) |
 | **《通用 @GM 面板、智能假人攻沙与 6 位房号联机指南》** | 跨引擎 `@GM` 注入原理、免费模拟充值赞助回调、AI 假人攻沙与好友联机架构 | [docs/gm-panel-and-lan-guide.md](docs/gm-panel-and-lan-guide.md) |
 | **《2026 电脑传奇单机方案横向对比评测》** | 手工架设 DBC2000 vs 网盘合集包 vs 单版本孤立端 vs 超玩传奇单机盒子（在线全文） | [https://www.77ycq.com/guide/chuanqi-danji-hezi-duibi-2026](https://www.77ycq.com/guide/chuanqi-danji-hezi-duibi-2026) |
-| **《传奇单机盒子常见问题百科 12 问》** | 安装兼容、¥1 测试天卡与邀新 3 天、3,150+ 老服点播、@GM、假人、联机与云存档速查 | [https://www.77ycq.com/guide/chuanqi-danji-changjian-wenda-daquan](https://www.77ycq.com/guide/chuanqi-danji-changjian-wenda-daquan) |
+| **《传奇单机盒子常见问题百科 12 问》** | 安装兼容、注册送 1 小时体验、¥1 测试天卡与邀新 3 天、3,150+ 老服点播、@GM、假人、联机与云存档速查 | [https://www.77ycq.com/guide/chuanqi-danji-changjian-wenda-daquan](https://www.77ycq.com/guide/chuanqi-danji-changjian-wenda-daquan) |
 
 ---
 
@@ -65,8 +65,8 @@ certutil -hashfile ChaowanMirBox_Setup.exe SHA256
 
 1. **Win7 / Win10 / Win11 玩传奇单机必须装 DBC2000 吗？Win7 提示缺 `api-ms-win-core-path-l1-1-0.dll` 怎么修？**  
    使用超玩传奇单机盒子无需装 DBC2000，全库版本已做 `server/` 与 `client/` 物理隔离并在启动时自动分配空闲本地端口，兼容 Win7 SP1 / Win8 / Win10 / Win11 (64位)。若曾误下旧版导致 Win7 报缺 `api-ms-win-core-path-l1-1-0.dll`，请从官网 [下载页](https://www.77ycq.com/download) 重新获取最新 `v1.1.38` 客户端，并安装至非系统盘纯英文目录（如 `D:\ChaowanMirBox`）。
-2. **新用户怎么低门槛试玩？怎么领 3 天全库会员？**  
-   微信扫码登录盒子后，可在会员中心选购低至 `¥1` 的测试天卡（24 小时全库畅玩）或永久次卡先实机验货；在盒内「联机大厅」填写好友邀请码，双方还可各领 3 天全库会员。
+2. **新用户怎么免费试玩？怎么领 3 天全库会员？**  
+   新用户微信扫码注册即送 **1 小时全库免费体验**，体验后还可在会员中心选购低至 `¥1` 的测试天卡（24 小时全库畅玩）或永久次卡；在盒内「联机大厅」填写好友邀请码，双方还可各领 3 天全库会员。
 3. **如何开启 `@GM` 后台、免费模拟充值与智能假人攻沙？**  
    进游戏建号后在盒内「游戏助手」一键授权角色名，聊天框发 `@GM` 打开通用控制台；点「模拟充值」可直接触发版本真实赞助回调；在助手开启智能假人后，土城与沙巴克皇宫会自动刷新 AI 假人陪玩并定时攻沙。
 4. **不用买云服务器，单机传奇怎么和好友联机？换电脑存档会丢吗？**  
